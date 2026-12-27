@@ -10,7 +10,7 @@ public class TCPejemplo1Cliente {
 		String Host = "192.168.1.67";
 		int Puerto = 6000;//puerto remoto	
 		
-		System.out.print("PROGRAMA CLIENTE INICIADO....");
+		System.out.print("PROGRAMA CLIENTE INICIADO. (Git Hub)..");
 		Socket Cliente = new Socket(Host, Puerto);
 
 		// CREO FLUJO DE SALIDA AL SERVIDOR	
